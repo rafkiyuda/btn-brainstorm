@@ -265,18 +265,18 @@ p{margin:0}
     <div class="box k1" style="border:0">
       <h4>2. Rekening anak di balé</h4>
       <p>Tabungan BTN Juara (usia 12 sampai 23 tahun) dengan kartu debit.</p>
-      <small style="color:inherit;opacity:.75">Orang tua hanya melihat “uang saku diterima” dan “kos lunas”, bukan rincian belanja.</small>
+      <small style="color:inherit;opacity:.75">Orang tua tetap mengirim dari bank mana pun. Yang berubah hanya rekening tujuannya.</small>
     </div>
     <div class="ar"><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M0 9H22" stroke="currentColor" stroke-width="2"/><path d="M20 3L28 9L20 15z" fill="currentColor"/></svg></div>
     <div class="split">
-      <div class="box"><h4>Tanggal 2: kos dibayar otomatis</h4><p>Transfer terjadwal berlabel Sewa ke rekening pemilik kos. Riwayat bayar tercatat atas nama anak.</p></div>
-      <div class="box"><h4>Tanggal 2: sisihan tabungan rumah</h4><p>Transfer terjadwal 5% ke SiMuda RumahKu atau BTN Siap. Ditabung lebih dulu, sebelum uangnya habis.</p></div>
+      <div class="box"><h4>Bayar kos dari balé</h4><p>Transfer ke rekening pemilik kos di bank mana pun. Biaya transfer dikembalikan, cashback untuk pengguna baru, dan bonus poin tiap bulan.</p></div>
+      <div class="box"><h4>Poin jadi tabungan rumah</h4><p>Poin dari bayar kos dan jajan bisa ditukar ke SiMuda RumahKu dengan nilai 1,2x.</p></div>
       <div class="box"><h4>Sisanya: belanja harian</h4><p>QRIS di kantin dan minimarket, top-up GoPay atau DANA, langsung dari balé.</p></div>
     </div>
   </div>
   <div class="after">
     <div class="box k3" style="border:0"><h4>Setiap transaksi jadi langkah ke rumah</h4><p>Belanja QRIS menambah balé Poin, dan poinnya bisa ditukar jadi saldo tabungan rumah. 76% responden survei tim (n=99) tertarik dengan fitur ini.</p></div>
-    <div class="box k2" style="border:0"><h4>Lulus, saldonya ikut naik tahap</h4><p>Saat gaji pertama masuk, saldo tabungan rumah dan riwayat bayar terbawa ke tahap M, dan sisihannya dinaikkan.</p></div>
+    <div class="box k2" style="border:0"><h4>Lulus, saldonya ikut naik tahap</h4><p>Saat gaji pertama masuk, saldo SiMuda RumahKu dan poin terbawa ke tahap M, lalu sisihan dari gaji tinggal disambungkan.</p></div>
   </div>
 
   <div class="risk">
@@ -295,10 +295,10 @@ const S=[
  b:'Nasabah sejak SMA yang sudah terbiasa bertransaksi di balé; dana kecil tapi masuk rutin',
  t:'Ulang tahun ke-17 (naik ke rekening penuh), atau diterima kuliah'},
 {l:'U',k:'k1',n:'Uang Saku',seg:'Mahasiswa 18–22, uang dari orang tua',g:'Edukasi dan tap-in',
- f:'Uang saku masuk ke balé, belanja harian lewat QRIS dan top-up, kos dibayar otomatis, sisihan tabungan rumah',
- p:'Tabungan BTN Juara, transfer terjadwal, QRIS, top-up e-wallet, balé Poin, SiMuda RumahKu',
- pa:'Pemilik kos di sekitar kampus (Kos Mitra BTN), orang tua sebagai pengirim uang saku dari bank mana pun, merchant QRIS sekitar kampus',
- b:'Transaksi harian, dana murah, riwayat bayar, akuisisi lewat orang tua',
+ f:'Kiriman orang tua masuk ke balé, kos dibayar dari balé ke bank mana pun, jajan lewat QRIS, poin jadi tabungan rumah',
+ p:'Tabungan BTN Juara, transfer BI-FAST, QRIS, top-up e-wallet, balé Poin, SiMuda RumahKu',
+ pa:'Orang tua sebagai pengirim kiriman bulanan dari bank mana pun, teman satu kos, merchant QRIS BTN sekitar kampus',
+ b:'Kiriman bulanan mendarat di BTN, transaksi harian, dana murah',
  t:'Gaji pertama masuk'},
 {l:'M',k:'k2',n:'Menabung',seg:'First jobber 22–25, masa kerja kurang dari 1 tahun',g:'Mengamankan',
  f:'Sisihan otomatis setiap gajian ke Dana Siap Akad, simulasi KPR',
@@ -484,47 +484,66 @@ const M=[
 {l:'U',k:'k1',n:'Uang Saku',comp:[
   ['Mandiri','Cashback QRIS di kantin kampus: Rp5 ribu di kawasan UI dan hingga 50% di 62 merchant kantin IPB, satu kali per nasabah. Reward saldo hingga Rp25 ribu untuk nasabah baru lewat kode referral','Hadiah sekali, tidak ada alasan kembali setelah cashback dipakai','Tidak ikut perang cashback kantin. Kita kejar pengeluaran bulanan terbesar: sewa kos'],
   ['BNI','KTM co-branding dengan kuota gratis saat aktivasi, cashback hingga Rp100 ribu untuk bayar biaya pendidikan di wondr, festival musik kampus','Terikat kampus mitra, dan bayar kuliah hanya per semester','Kos ada di sekitar kampus mana pun, termasuk kampus mitra BNI, dan dibayar setiap bulan'],
-  ['BRI','BRImo Campus Ambassador: sekitar 200 mahasiswa dari 11 kampus di Surabaya, kompetisi tiga bulan','Berbasis kompetisi di kampus dan berhenti saat kompetisi selesai','Ketua Kos sebagai duta: berbasis tempat tinggal dan berulang setiap bulan'],
-  ['BCA','Tahapan Xpresi dengan lebih dari 50 desain kartu, voucher Blibli Rp50 ribu untuk buka rekening, Beasiswa Bakti BCA','Insentif berhenti di pembukaan rekening','Insentif dibayar setiap bulan sewa dibayar tepat waktu, bukan sekali di depan'],
-  ['Mamikos, GoPay, OVO','Bayar kos di aplikasi Mamikos dengan MamiPoin dan perlindungan MamiProtects, promo GoPay dan cashback OVO','Hanya untuk kos yang terdaftar di Mamikos, poin hanya untuk potongan sewa','Berlaku untuk kos mana pun yang dibayar langsung ke pemilik, dan poinnya bisa jadi tabungan rumah']],
- who:'Mahasiswa 18–22 tahun. Dua aliran uang rutin yang dikejar: uang saku dari orang tua dan bayar kos. Pintu utamanya kos, karena ada di sekitar kampus mana pun, ditambah SiMuda RumahKu sebagai tujuan poin.',
- stx:[['Pemilik kos tidak mau repot ganti cara','Selama ini kos dibayar tunai atau transfer langsung ke pemilik','Pemilik tidak perlu mengubah apa pun: penghuni cukup memasang transfer terjadwal ke rekening pemilik. Insentif pemilik adalah pembayaran yang tepat waktu dan rekap otomatis'],
-  ['Kos dibayar lewat QRIS kena biaya','MDR QRIS 0% untuk usaha mikro hanya sampai Rp500.000 per transaksi, sedangkan sewa kos biasanya lebih besar','Sewa dibayar lewat transfer terjadwal ke rekening pemilik, bukan QRIS. QRIS hanya untuk pembayaran kecil seperti laundry atau galon'],
-    ['Ketua kos tidak mau repot jadi duta','Tidak ada imbalan yang jelas','Bonus tambahan untuk ketua kos dan label Kos Mitra untuk pemilik. Ambang 5 penghuni dan 3 bulan mencegah bonus dari akun pasif'],
-  ['Mahasiswa belum punya penghasilan','Tidak ada uang untuk ditabung rutin','SiMuda RumahKu diisi dari konversi poin, bukan setoran wajib besar. Minimal setoran SiMuda RumahKu perlu dikonfirmasi ke BTN']],
- drop:[['KIP Kuliah: Atur Biaya Hidup','Penerima sudah otomatis nasabah BTN di kampus yang memilih BTN, jadi tidak ada akuisisi. Dana bantuan sosial sensitif untuk aktivasi, dan tidak ada pengikat setelah lulus. Sudutnya dipindah ke tahap Akad: alumni penerima KIP Kuliah yang sudah bekerja adalah calon debitur KPR subsidi.'],
+  ['BRI','BRImo Campus Ambassador: sekitar 200 mahasiswa dari 11 kampus di Surabaya, kompetisi tiga bulan','Berbasis kompetisi di kampus dan berhenti saat kompetisi selesai','Bonus grup satu kos: berbasis tempat tinggal, tanpa duta, dan berjalan selama mereka tinggal'],
+  ['BCA','Tahapan Xpresi dengan lebih dari 50 desain kartu, voucher Blibli Rp50 ribu untuk buka rekening, Beasiswa Bakti BCA','Insentif berhenti di pembukaan rekening','Insentif dibayar setiap bulan kos dibayar dari balé, bukan sekali di depan'],
+  ['Mamikos, GoPay, OVO','Bayar kos di aplikasi Mamikos: cashback GoPay Rp50 ribu, cashback OVO 50% maksimal 50 ribu, MamiPoin untuk potongan tagihan berikutnya, perlindungan MamiProtects','Hanya untuk kos yang terdaftar di Mamikos, poin hanya untuk potongan sewa','Berlaku untuk kos mana pun, ke rekening pemilik di bank mana pun, dan poinnya bisa jadi tabungan rumah']],
+ who:'Mahasiswa perantau 18–22 tahun. Yang dikejar dua aliran uang rutin: kiriman bulanan dari orang tua dan bayar kos. Pemilik kos tidak perlu ikut apa pun. Pesan utama: minta kiriman bulanan ke balé, bayar kos dari situ, dapat cashback dan poin.',
+ stx:[['Pemilik kos harus ikut?','Program lama (Kos Mitra BTN) membuat pemilik yang jadi nasabah, bukan mahasiswa','Tidak. Mahasiswa transfer dari balé ke rekening pemilik di bank mana pun. Seluruh benefit jatuh ke mahasiswa'],
+  ['Ada risiko kredit atau dana talangan?','Skema cicil atau nabung kos bisa disalahpahami sebagai pinjaman','Tidak ada. Ini transfer biasa dari saldo mahasiswa sendiri. BTN tidak menalangi apa pun'],
+  ['Biaya transfer ke bank pemilik','Transfer BI-FAST dari balé kena Rp2.500','Biaya transfer ke rekening kos dikembalikan, meniru Bale Be Free dan cashback biaya BI-FAST yang sudah dipakai BTN'],
+  ['Orang tua sekarang kirim ke bank yang sama (gratis)','Pindah kiriman ke balé bisa menambah biaya BI-FAST Rp2.500 per bulan di sisi orang tua','Nilai yang didapat mahasiswa per bulan lebih besar: poin kos dan cashback Balé 3S 30% hingga Rp15 ribu per transaksi, maksimal 5 kali per bulan'],
+  ['Cashback diakali transfer ke teman lalu dikembalikan','Transfer Rp300 ribu ke teman, dapat cashback, uangnya dikembalikan','Cashback hanya untuk pengguna baru balé, sekali per NIK, cair setelah dua bulan berturut-turut ke rekening yang sama atau satu pelunasan tahunan minimal Rp3 juta. Nama penerima harus beda dari pengirim. Risiko tertingginya setara promo Cashback New User yang sudah dijalankan BTN'],
+  ['Bagaimana BTN tahu itu bayar kos?','Menambah kategori Sewa/Kos berarti fitur baru','Tidak perlu label. Sistem mengenali pola: rekening tujuan yang sama, nominal sama, minimal Rp300 ribu, berulang tiap bulan'],
+  ['Transfer terjadwal ke bank lain belum terverifikasi di balé','Kalau fiturnya tidak ada, program gagal','Program tidak bergantung pada transfer terjadwal. Transfer manual tetap dihitung. Transfer terjadwal hanya pelengkap bila tersedia'],
+  ['Kos tahunan, tidak ada bayar bulanan','Di sekitar beberapa kampus (contoh UNNES) hampir semua kos hanya menerima sewa tahunan','Pelunasan tahunan tetap mendapat cashback pertama dan bonus poin sekali. Pemakaian rutin datang dari kiriman bulanan dan QRIS jajan'],
+  ['Poin balé dinilai kurang menarik','30% pemilik balé di survei tim menilai promo dan poin tidak menarik','Poin bisa ditukar ke SiMuda RumahKu dengan nilai 1,2x, selain voucher yang sudah ada. Dua komponen utama berupa uang (cashback dan biaya transfer gratis), bukan poin'],
+  ['Overlap dengan Member Get Member','Bonus referral dobel','Referral tetap memakai MGM apa adanya. Yang baru hanya bonus grup satu kos, dihitung dari rekening tujuan yang sama'],
+  ['Biaya program','Cashback, biaya transfer, poin','Sekitar Rp50 ribu sekali, Rp2.500 per bulan, dan poin yang dibatasi per bulan. Sebagai gantinya kiriman bulanan (rata-rata pengeluaran mahasiswa Jogja Rp2,97 juta per bulan) mendarat di BTN']],
+ drop:[['Kos Mitra BTN (versi pemilik kos)','Salah sasaran. Yang jadi nasabah pemilik kos, sedangkan mahasiswa tetap bisa bayar dari BCA atau bank lain. Butuh tenaga sales cabang untuk hasil yang tidak menyentuh target.'],
+  ['Rapor Bayar Sewa sebagai bukti kemampuan KPR','Penilaian KPR punya syarat baku (penghasilan, rasio cicilan, SLIK OJK). Riwayat sewa tidak diakui, dan uang kos mahasiswa umumnya dari orang tua, jadi tidak menggambarkan kemampuan mahasiswa.'],
+  ['Kos Tahunan, Nabungnya Bulanan (BTN Siap)','Mahasiswa yang bayar bulanan terbebani dobel (sewa bulan ini dan tabungan tahun depan). Selisih harga bulanan dan tahunan tidak punya data yang konsisten, dan penguncian dana BTN Siap belum terverifikasi.'],
+  ['Ketua Kos sebagai duta','Butuh orang yang mau repot dan label dari pemilik kos. Diganti bonus grup otomatis dari rekening tujuan yang sama.'],
+  ['KIP Kuliah: Atur Biaya Hidup','Penerima sudah otomatis nasabah BTN di kampus yang memilih BTN, jadi tidak ada akuisisi. Dana bantuan sosial sensitif untuk aktivasi, dan tidak ada pengikat setelah lulus. Sudutnya dipindah ke tahap Akad: alumni penerima KIP Kuliah yang sudah bekerja adalah calon debitur KPR subsidi.'],
   ['Paket Maba lewat KTM co-branding','KTM co-branding adalah program BTN yang sudah berjalan dan bergantung pada perjanjian kerja sama dengan kampus, bukan pekerjaan marketing. Memasukkannya hanya mengulang program yang ada. Kampus besar lain juga sudah terikat dengan bank KTM masing-masing (misalnya BNI di UGM dan Udayana, BRI di Universitas Jember).'],
   ['Musim Maba dan Squad Angkatan','Tidak ada data yang mendukung bahwa mekanik tantangan SMA cocok untuk mahasiswa. Saldo dan poin dari tahap R cukup terbawa di rekening yang sama, tanpa program khusus.'],
   ['Kerja sama Mamikos','Tidak ditemukan kerja sama BTN dengan Mamikos, dan BTN tidak tercantum di metode bayar yang disebut Mamikos. Mamikos sudah punya MamiPoin dan promo bersama GoPay, jadi kita hanya akan menumpang loyalty pihak lain.'],
-  ['Mode Ortu sebagai kampanye sendiri','Kiriman uang saku terjadwal dari orang tua tetap dipakai sebagai fitur di alur uang saku, bukan program terpisah.'],
+  ['Mode Ortu sebagai kampanye sendiri','Kiriman bulanan dari orang tua dipakai sebagai pesan utama Bayar Kos Pakai balé, bukan program terpisah.'],
   ['Anti Tanggal Tua (konten kreator)','Konten saja tidak menghasilkan retensi. Dipakai sebagai kanal pendukung.'],
   ['Jajan Jadi Bata','Sudah tercakup oleh Poin ke SiMuda RumahKu.'],
   ['Bayar UKT dari balé sebagai program','Sekali per semester dan sering dibayar orang tua.'],
   ['Rekening cuan mahasiswa','Pemasukan sampingan mahasiswa sering masuk ke e-wallet, belum ada alasan kuat pindah ke bank.']],
  acts:[
- {t:'Kos Mitra BTN',jl:'Pengeluaran rutin terbesar',st:'new',pr:'Tinggi',
-  idea:'BTN mendekati pemilik kos di sekitar kampus, lewat kantor cabang terdekat. Pemilik kos membuka rekening usaha BTN dan QRIS BTN untuk pembayaran kecil (laundry, galon). Penghuni memasang transfer terjadwal sewa di balé ke rekening pemilik, dan mendapat pengingat sebelum jatuh tempo, bukti bayar otomatis, serta balé Poin untuk setiap bulan yang dibayar tepat waktu. Pemilik kos mendapat rekap pembayaran penghuni dan bantuan pengurusan NIB.',
-  why:'Sewa kos adalah salah satu pengeluaran terbesar mahasiswa perantau dan berulang tiap bulan. Pemilik kos kini wajib punya NIB, jadi usaha kos makin formal dan butuh rekening usaha. Di survei tim, 36 dari 57 mahasiswa (63%) tinggal di kos.',
-  out:'Pemilik kos mitra di sekitar kampus, dan penghuni yang membayar sewa lewat balé. Target usulan: 50 kos per kampus di tahun pertama.',
-  ret:'Sewa berulang setiap bulan selama masa kuliah. Riwayat bayar tepat waktu tercatat atas nama mahasiswa dan terbawa ke tahap berikutnya.',
-  bm:'Indonesia: Survei Biaya Hidup Mahasiswa UPN Veteran Yogyakarta dan Bank Indonesia mencatat sewa pondokan dan makan sebagai dua pengeluaran terbesar mahasiswa. Mamikos menyebut mayoritas penyewa kos adalah mahasiswa, dan pemilik kos wajib punya perizinan berusaha sesuai Permendag 19/2026.',
-  worth:'Biaya berupa tenaga sales cabang untuk mendekati pemilik kos dan poin untuk penghuni. Hasilnya dua nasabah sekaligus: pemilik kos sebagai nasabah usaha dan penghuni sebagai nasabah ritel.',
-  ch:'Kantor cabang dekat kampus, komunitas pemilik kos, WhatsApp penghuni',ft:'Transfer terjadwal, QRIS BTN Merchant, Tabungan BTN Bisnis, balé Poin, notifikasi'},
- {t:'Ketua Kos',jl:'Referral berbasis tempat tinggal',st:'new',pr:'Tinggi',
-  idea:'Di setiap Kos Mitra BTN, satu penghuni (biasanya ketua kos atau penghuni lama) menjadi duta. Ia membagikan kode referral balé ke penghuni lain dan ke penghuni baru di awal semester. Kalau minimal 5 penghuni di kos itu membayar sewa lewat balé selama tiga bulan berturut-turut, semua penghuni dapat bonus poin, ketua kos dapat bonus tambahan, dan pemilik kos dapat label Kos Mitra BTN di kosnya.',
-  why:'Membayar kos secara kolektif lewat ketua kos sudah jadi praktik yang dikenal. Penelitian KTM co-branding di UGM menemukan pengaruh sosial ikut menentukan apakah mahasiswa benar-benar memakai layanan bank. Ajakan dari teman satu kos lebih dekat daripada ajakan dari duta kampus.',
-  out:'Kos dengan minimal 5 penghuni aktif di balé. Target usulan: 40% Kos Mitra BTN mencapai ambang ini di semester pertama.',
-  ret:'Bonus baru keluar setelah tiga bulan berturut-turut, jadi yang diukur kebiasaan bayar bulanan, bukan sekadar daftar.',
-  bm:'Pembanding: BRImo Campus Ambassador melibatkan sekitar 200 mahasiswa dari 11 kampus di Surabaya dalam kompetisi tiga bulan. Ketua Kos memakai logika yang sama, pengaruh teman, tetapi menempel pada tagihan bulanan sehingga tidak berhenti saat kompetisi selesai.',
-  worth:'Biaya berupa poin, hanya dibayar untuk kos yang mencapai ambang. Memakai kode referral yang sudah ada di profil balé.',
-  ch:'Grup WhatsApp penghuni kos, pemilik kos',ft:'Kode referral balé, transfer terjadwal, balé Poin'},
+ {t:'Bayar Kos Pakai balé',jl:'Pintu masuk: cashback dan transfer gratis',st:'plug',pr:'Tinggi',
+  idea:'Mahasiswa minta kiriman bulanan orang tua masuk ke balé, lalu bayar kos dari balé ke rekening pemilik di bank mana pun. Pengguna baru balé dapat cashback 100% maksimal Rp50 ribu setelah dua bulan berturut-turut bayar ke rekening kos yang sama, atau setelah satu pelunasan sewa tahunan minimal Rp3 juta. Biaya transfer BI-FAST ke rekening kos dikembalikan setiap bulan. Pemilik kos tidak perlu ikut apa pun.',
+  why:'Sewa kos dan makan adalah pengeluaran terbesar mahasiswa perantau (Survei Biaya Hidup Mahasiswa UPN dan BI), dan 36 dari 57 mahasiswa di survei tim tinggal di kos. Mamikos membuktikan mahasiswa mau pindah cara bayar kos kalau ada cashback, tapi hanya untuk kos yang terdaftar di Mamikos.',
+  out:'Pengguna baru balé dari mahasiswa perantau yang membayar kos dari balé. Target usulan dihitung per kota kampus.',
+  ret:'Kiriman bulanan orang tua mendarat di BTN, lalu dipakai untuk kos, QRIS jajan (cashback Balé 3S), dan top-up dari aplikasi yang sama.',
+  bm:'Program internal BTN: Cashback New User balé (cashback 100% maksimal Rp50 ribu untuk nasabah dan pengguna baru balé) dan Bale Be Free (bebas biaya transfer). Pembanding Indonesia: Mamikos memberi cashback GoPay Rp50 ribu dan cashback OVO 50% maksimal 50 ribu untuk bayar kos.',
+  worth:'Sekitar Rp50 ribu sekali per pengguna baru ditambah Rp2.500 per bulan. Mekanisme dan klausul anti-fraud sudah pernah dijalankan BTN.',
+  ch:'TikTok dan Instagram mahasiswa, grup WhatsApp kos, notifikasi balé',ft:'Transfer BI-FAST, cashback, buka rekening online, QRIS, Balé 3S'},
+ {t:'Poin Kos Rutin',jl:'Retensi: bonus tiap bulan bayar kos',st:'plug',pr:'Tinggi',
+  idea:'Setiap bulan mahasiswa bayar kos dari balé ke rekening kos yang sama, ia dapat bonus balé Poin. Bonus tambahan di bulan ke-3 dan ke-6 berturut-turut. Sistem mengenali pembayaran kos dari polanya (rekening tujuan sama, nominal sama, minimal Rp300 ribu, nama penerima beda dari pengirim), jadi tidak perlu fitur label baru. Transfer manual tetap dihitung.',
+  why:'BTN sudah menjalankan mekanisme yang sama untuk debitur KPR lewat Balé Poin OTP: bonus poin untuk mengubah kebiasaan membayar angsuran supaya tepat waktu, hingga 50.000 poin. Kita memakainya untuk segmen baru dengan tagihan bulanan yang mirip, yaitu sewa kos.',
+  out:'Mahasiswa yang membayar kos dari balé minimal 3 bulan berturut-turut.',
+  ret:'Bonus naik di bulan ke-3 dan ke-6, jadi yang dihargai kebiasaan, bukan satu kali transaksi.',
+  bm:'Program internal BTN: Balé Poin OTP (2024–2025) untuk debitur. Pembanding Indonesia: MamiPoin Mamikos memberi poin setiap bayar kos.',
+  worth:'Biaya berupa poin dengan batas per bulan. Tidak ada biaya tenaga sales.',
+  ch:'Notifikasi balé',ft:'balé Poin, transfer BI-FAST, transfer terjadwal bila tersedia'},
+ {t:'Satu Kos Pakai balé',jl:'Referral antarpenghuni',st:'plug',pr:'Sedang',
+  idea:'Penghuni mengajak teman satu kos dengan kode referral balé (Member Get Member yang sudah ada, Rp25 ribu per aktivasi). Kalau minimal 5 pengguna membayar ke rekening kos yang sama selama 3 bulan berturut-turut, semuanya dapat bonus poin grup. Tidak ada duta dan tidak ada label dari pemilik kos. Grupnya dikenali otomatis dari rekening tujuan yang sama.',
+  why:'Penelitian KTM co-branding di UGM menemukan pengaruh sosial ikut menentukan apakah mahasiswa benar-benar memakai layanan bank. Teman satu kos adalah lingkaran sosial yang paling dekat.',
+  out:'Kos dengan minimal 5 penghuni yang membayar dari balé.',
+  ret:'Bonus grup baru keluar setelah 3 bulan, jadi akun pasif tidak dihitung.',
+  bm:'Program internal BTN: Member Get Member balé. Pembanding: BRImo Campus Ambassador berbasis kompetisi tiga bulan yang berhenti saat kompetisi selesai.',
+  worth:'MGM tetap memakai anggaran yang sudah ada. Yang baru hanya bonus grup, dibayar untuk kos yang mencapai ambang.',
+  ch:'Grup WhatsApp kos',ft:'Kode referral balé, balé Poin'},
  {t:'Poin ke SiMuda RumahKu',jl:'Jembatan ke tahap M',st:'plug',pr:'Sedang',
-  idea:'Poin dari bayar kos tepat waktu dan transaksi harian bisa ditukar ke Tabungan BTN SiMuda RumahKu dengan nilai 1,2x, lebih tinggi dari tukar ke voucher. SiMuda RumahKu dibuka dari balé dengan rekening Juara sebagai rekening induk.',
-  why:'SiMuda RumahKu adalah tabungan BTN yang memang dirancang untuk pelajar dan anak muda supaya bisa punya rumah sejak dini. Di survei tim, 76% responden tertarik poin ditukar jadi saldo tabungan rumah.',
-  out:'Mahasiswa yang punya saldo SiMuda RumahKu sebelum lulus. Target usulan: 25% pengguna Kos Mitra BTN.',
+  idea:'Poin dari bayar kos dan transaksi harian bisa ditukar ke Tabungan BTN SiMuda RumahKu dengan nilai 1,2x, lebih tinggi dari tukar ke voucher. SiMuda RumahKu dibuka dari balé dengan rekening Juara sebagai rekening induk.',
+  why:'SiMuda RumahKu adalah tabungan BTN yang memang dirancang untuk anak muda supaya bisa punya rumah sejak dini. Di survei tim, 76% responden tertarik poin ditukar jadi saldo tabungan rumah.',
+  out:'Mahasiswa yang punya saldo SiMuda RumahKu sebelum lulus. Target usulan: 25% peserta Poin Kos Rutin.',
   ret:'Saldo SiMuda RumahKu terbawa ke tahap M, dan setoran bulanan dari gaji pertama tinggal disambungkan.',
-  bm:'Produk BTN: SiMuda RumahKu bisa dibuka usia 18–30 tahun, berjangka 1–15 tahun, dengan rekening induk termasuk BTN Juara. Pembanding: Livin’poin Mandiri ditukar jadi potongan harga di merchant makanan. Poin kompetitor habis di konsumsi, poin balé bisa menjadi tabungan rumah.',
-  worth:'Biaya berupa selisih nilai tukar poin, dan dananya tetap tinggal di BTN.',
+  bm:'Produk BTN: SiMuda RumahKu bisa dibuka usia 18–30 tahun, berjangka 1–15 tahun, dengan rekening induk termasuk BTN Juara. Pembanding: Livin’poin Mandiri ditukar jadi potongan harga di merchant. Poin kompetitor habis di konsumsi, poin balé bisa menjadi tabungan rumah.',
+  worth:'Biaya berupa selisih nilai tukar poin, dan dananya tetap tinggal di BTN. Integrasi poin ke SiMuda RumahKu perlu dikonfirmasi ke BTN.',
   ch:'Notifikasi balé, halaman tukar poin',ft:'balé Poin, Tabungan BTN SiMuda RumahKu, Tabungan BTN Juara'}]},
 {l:'M',k:'k2',n:'Menabung',who:'Sasaran: first jobber 22 sampai 25 tahun di tahun pertama kerja',acts:[
  {t:'Gaji Pertama buat Ortu, Gaji Kedua buat Rumahmu',st:'new',pr:'Tinggi',
@@ -553,7 +572,7 @@ const M=[
   worth:'Biaya rendah karena pembicaranya petugas KPR internal.',
   ch:'TikTok Live, Instagram',ft:'Rekomendasi Pinjaman, cek kesiapan KPR, balé Properti'},
  {t:'Jalur Siap Akad',st:'plug',pr:'Tinggi',
-  idea:'Di Harpropnas Fest, BTN Expo, dan akad massal, nasabah yang punya Dana Siap Akad atau riwayat bayar sewa mendapat jalur cepat: konsultasi prioritas dan proses pengajuan yang lebih singkat.',
+  idea:'Di Harpropnas Fest, BTN Expo, dan akad massal, nasabah yang punya Dana Siap Akad mendapat jalur cepat: konsultasi prioritas dan proses pengajuan yang lebih singkat.',
   why:'Event properti BTN sudah berjalan bersama Rumah123, dan Gen Z serta milenial menyumbang 63,5% pencarian hunian.',
   out:'Pengajuan KPR dari pemegang Dana Siap Akad.',
   ret:'Menabung di BTN mendapat penghargaan nyata saat akad, sehingga ada alasan untuk tidak menabung di bank lain.',
@@ -610,7 +629,7 @@ ${m.lesson?`<p class="lesson">${m.lesson}</p>`:''}
 const R=[
 ['Uang langsung dipindah ke e-wallet','Mahasiswa bisa memakai balé hanya sebagai tempat transit.','Top-up dari balé tetap dihitung sebagai transaksi, dan sisihan tabungan rumah terpotong lebih dulu pada tanggal 2.'],
 ['Orang tua tidak punya alasan berubah','Mengirim uang lewat bank biasa sudah cukup bagi mereka.','Orang tua mendapat bukti kos lunas dan kiriman otomatis. Mulai dari orang tua yang sudah debitur BTN, karena mereka sudah ada di balé.'],
-['Bank digital punya kantong lebih canggih','Jago, SeaBank, dan blu sudah kuat di fitur kantong.','Bersaing bukan di fitur kantong, tetapi di tujuannya: tabungan dan riwayat bayar yang dihitung untuk KPR di BTN.'],
+['Bank digital punya kantong lebih canggih','Jago, SeaBank, dan blu sudah kuat di fitur kantong.','Bersaing bukan di fitur kantong, tetapi di tujuannya: tabungan yang menjadi Dana Siap Akad di BTN.'],
 ['Anak merasa diawasi','Kalau orang tua bisa melihat semua belanja, anak cenderung pindah ke e-wallet.','Orang tua hanya melihat uang saku diterima dan kos lunas, bukan rincian belanja.'],
 ['Pembagian tidak terjadi otomatis saat uang masuk','balé menjadwalkan transfer berdasarkan tanggal, bukan saat dana masuk.','Jadwal pembagian dipasang sehari setelah tanggal kiriman orang tua. Semua memakai fitur transfer terjadwal yang sudah ada.'],
 ['Uang saku terlalu kecil untuk ditabung','Nominal sisihan 5% dari uang saku memang kecil.','Ukuran keberhasilannya kebiasaan dan riwayat, bukan besar saldo. Poin dari belanja menambah saldo tanpa memotong uang saku.']
