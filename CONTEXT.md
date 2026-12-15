@@ -1,0 +1,85 @@
+# Konteks tim: strategi RUMAH untuk balé by BTN
+
+Kompetisi 23rd MIST IMCC FEB UI, kasus balé by BTN. Paper dikumpulkan 19 Desember 2026.
+Diperbarui 15 Desember 2026, setelah cek masukan sesi mentor Kak Belinda.
+
+- Web tim: https://btn-brainstorm.vercel.app (file `index.html`, deploy otomatis dari branch `main`)
+- Versi sebelum sesi mentor: `versi-1.html`
+
+## Aturan tim
+
+- Fokus marketing, inovasi produk seminimal mungkin. Program memakai produk dan fitur BTN yang sudah ada.
+- Tidak memakai em dash. Bahasa Indonesia yang natural.
+- Semua target berstatus usulan dan perlu dikalibrasi dengan data BTN.
+
+## Payung dan positioning
+
+- Payung siklus: **"Dari rekening pertama, sampai rumah pertama."** Dipakai untuk judul strategi di paper dan kampanye merek jangka panjang.
+- Pesan konsumen jangka pendek: "Transaksi harian yang sama, tapi ujungnya rumah pertama." Dipakai untuk iklan empat program jangka pendek usia 22–30.
+- Pernyataan positioning: Untuk anak muda Indonesia yang ingin punya rumah suatu hari nanti, balé adalah aplikasi bank harian yang menyambungkan setiap transaksi ke langkah menuju rumah pertama, karena BTN adalah bank yang paling banyak mengantar keluarga Indonesia ke rumah pertama.
+- Brand equity: urusan rumah ya BTN, dan jalannya dimulai sejak rekening pertama di balé. Ditulis sebagai masukan mentor yang diterima dan dipertajam (analogi kategori: UMKM ke BRI, bisnis ke BCA atau Mandiri, pendidikan ke BNI, rumah ke BTN).
+- Paragraf jembatan: balé sudah mencapai 5,02 juta pengguna terdaftar, tetapi aplikasi yang lengkap dan membantu tidak cukup karena semua bank juga begitu. RUMAH adalah nilai yang membuat orang memilih balé.
+- Urutan pesan: harian dulu, rumah kemudian. Survei tim (n=99): pesan "satu aplikasi" dipilih 61%, pesan "rumah" 16%.
+
+## RUMAH dalam satu tabel
+
+| Tahap | Fungsi bisnis | Peran | Program payung | Tagline | Ukuran utama | Pemicu naik |
+|---|---|---|---|---|---|---|
+| R Rintis (SMA 15–18) | Akuisisi | Mulai kebiasaannya | Sekolah Juara balé | Nabung jadi seru sejak putih abu-abu. | Sekolah mitra aktif, pelajar selesai Misi 26 Hari per semester | Usia 17 atau diterima kuliah |
+| U Uang Saku (mahasiswa 18–22) | Aktivasi | Tumbuhkan saldonya | balé Kampus Pass, pesan utama "DP dicicil sejak kuliah" | Tiap uang masuk, DP ikut nambah. | Pemegang Kampus Pass aktif di bulan ke-3 dan ke-6 | Gaji pertama masuk |
+| M Menabung (first jobber 22–25) | Dana murah | Kunci DP-nya | Setahun Siap KPR | Tiap gajian, DP rumah nambah sendiri. | Target Dana Siap Akad tercapai dalam 12 bulan | Syarat KPR terpenuhi dan Dana Siap Akad mencapai target |
+| A Akad (25–30, siap KPR) | Konversi KPR | Wujudkan akadnya | Cek Siap KPR | Nggak perlu nunggu mapan, cukup tahu kapan siap. | Pengguna Cek Siap KPR yang mengajukan dalam 90 hari | Akad dan serah terima kunci |
+| H Huni (debitur KPR) | Retensi | Jaga rumahnya | Rumah Saya (kampanye: Sekalian di balé) | Kunci di tangan, urusan rumah beres di balé. | Debitur dengan dua tagihan rumah rutin di bulan ke-12 | Anak usia sekolah, kembali ke R (bonus) |
+
+## Program per tahap
+
+- **R:** Sekolah Juara balé (kerja sama sekolah atau yayasan, modul literasi, laporan literasi tahunan, kantin QRIS). Skema: Misi 26 Hari, Misi Bareng, Kelas Rumah 30 Detik. Pintu masuk: Kemendikdasmen, yayasan swasta, kota tier 2. Sekolah negeri DKI lewat literasi saja karena KJP Plus disalurkan lewat Bank DKI.
+- **U:** Poin Rumah (prioritas tinggi, pesan utama U, tampil dalam rupiah dan persen DP), balé Kampus Pass (pengait bulanan, mitra brand per kuartal, benefit hanya untuk yang aktif bulan ini), Setiap Uang Masuk Sebagian ke Rumah, Bayar Kos Pakai balé, Satu Kos Pakai balé, Dari Kos ke Rumah.
+- **M:** Setahun Siap KPR. BTN Siap sebagai Dana Siap Akad, target dari AI Gaji Segini, transfer berkala dari bank gaji, hitung mundur syarat KPR subsidi, kota tier 2 lebih dulu.
+- **A:** Kampanye Kamu Bisa (lanjutan ajakan BTN "tak perlu tunggu mapan" di BTN Expo 2026), AI Gaji Segini Bisa Rumah Apa?, Cek Siap KPR (6 hal, status Siap/Hampir/Belum), Rumah Bareng Komunitas, Voucher Akad. Tidak ada antrean prioritas. Rent To Own cabang prioritas rendah.
+- **H:** Rumah Saya 90 Hari (hadiah sekali di bulan ke-3), Bantalan Cicilan (tabungan biasa, diisi dari sisa Dana Siap Akad), Layanan Rumah Pertama (Home Service, BTN Homepower, Smart Residence), Rapor Rumah tahunan dan Tahun Ajaran Baru.
+
+## Keputusan yang sudah dikunci
+
+- **Pangsa KPR subsidi: 69%.** Sumber: Kontan, 26 Oktober 2026, "BTN Salurkan KPR Rp 552 Triliun, Kuasai 69% Pasar KPR Subsidi" (pangsa pasar KPR subsidi hingga September 2026). https://keuangan.kontan.co.id/news/btn-salurkan-kpr-rp-552-triliun-kuasai-69-pasar-kpr-subsidi. Angka 46% tidak punya sumber dan sudah diganti di semua bagian.
+- **Tiga istilah:** Poin Rumah (poin yang bisa jadi tabungan), Dana Siap Akad (saldo DP, apa pun produk BTN-nya, dengan target di dalamnya; menggantikan "Target KPR"), Langkah Rumah (kartu progres yang ikut naik tahap; menggantikan "kartu tujuan rumah" dan "tingkat Langkah Rumah").
+- **Sekalian di balé** bukan program terpisah, tetapi nama kampanye untuk Rumah Saya.
+- **Cek Siap KPR hal ke-6:** dana darurat dihitung dari sisa Dana Siap Akad setelah DP dan biaya akad (minimal 1 kali cicilan), karena Bantalan Cicilan baru dibuat setelah akad.
+- **Benchmark Youth Housing Dream:** versi balé adalah Voucher Akad, bukan jalur prioritas.
+- Kartu positioning H tidak lagi menyebut "Cicilan Aman Otomatis" dan "tingkat Langkah Rumah" (bukan fitur BTN).
+
+## Cek masukan Kak Belinda (20 poin)
+
+Semua poin di bawah adalah masukan Kak Belinda, termasuk untuk tahap A dan H. Satu poin soal retensi datang dari Rafki dan disetujui Kak Belinda.
+
+| Poin | Status | Yang dilakukan |
+|---|---|---|
+| Bangun brand equity "urusan rumah ya BTN" dulu | Terjawab | Bagian "Sebelum RUMAH", ditulis sebagai diterima dan dipertajam |
+| RUMAH melanjutkan strategi BTN memperkenalkan balé | Terjawab | Paragraf jembatan (5,02 juta pengguna) |
+| R: payung komunitas sekolah lewat B2B, beri nama dulu | Terjawab | Sekolah Juara balé |
+| R: MoU Dinas Pendidikan DKI | Sebagian | Diganti Kemendikdasmen, yayasan swasta, kota tier 2. Angka skala pengganti belum ada |
+| U: kerja sama brand, ekosistem bernama, mitra bergilir | Terjawab | balé Kampus Pass |
+| U: aplikasi uang saku terlalu ramai | Sebagian | Isi U dibuka ke semua uang masuk. Nama tahap masih Uang Saku |
+| U: bungkus dengan value kuat, poin untuk DP | Terjawab | "DP dicicil sejak kuliah" jadi pesan utama, Poin Rumah prioritas tinggi |
+| M: sistem otomatis seperti target di Bibit khusus KPR | Terjawab | Setahun Siap KPR, tagline M |
+| M: kota tier 2 | Sebagian | Kota tier 2 lebih dulu. Sebaran FLPP per kota perlu diminta ke BTN |
+| Retensi, bukan aktivasi (Rafki, disetujui Kak Belinda) | Terjawab | Kotak retensi, ukuran aktif bulan ke-3 dan ke-6 |
+| A: dekati 25–30 lewat komunitas, tunjukkan benang merah | Terjawab | Rumah Bareng Komunitas, kartu Langkah Rumah |
+| A: kampanye Kamu Bisa sebelum Cek Siap KPR | Terjawab | Urutan A baru |
+| A: AI Gaji Segini yang personal | Terjawab | Asisten AI, hasil kisaran |
+| A: AI di depan simulasi KPR, beda dari Indikasi Limit | Sebagian | Cek Siap KPR 6 hal. Indikasi Limit belum ditemukan di sumber publik |
+| A: benefit konkret dari tahap sebelumnya | Terjawab | Voucher Akad bertingkat, riwayat transaksi sebagai bahan pertimbangan |
+| A: jangan antrean prioritas, beri voucher | Terjawab | Jalur Siap Akad dihapus, benchmark diperbaiki |
+| H: rangkai fitur BTN yang sudah ada | Terjawab | Rumah Saya, kartu H diperbaiki |
+| H: Bantalan Cicilan realistis, bisa ditarik kapan saja | Terjawab | Tabungan biasa, hal ke-6 Cek Siap KPR diperbaiki |
+| H: hadiah Rumah Saya 90 Hari untuk konsistensi 3 bulan | Terjawab | Hadiah sekali di bulan ke-3, digabung dengan Sekalian di balé |
+| H: retensi tidak bergantung loop H ke R | Sebagian | Loop jadi bonus. Banner siklus di timeline masih menyebut data wali |
+
+## Yang masih terbuka
+
+1. Ganti nama tahap U jadi "Uang Pertama"? Dokumen cek feedback mengusulkannya, tetapi web masih memakai "Uang Saku" sampai tim memutuskan.
+2. Banner siklus H ke R di timeline masih menyebut pembukaan rekening anak lewat data wali, yang belum terverifikasi. Belum diubah.
+3. Indikasi Limit belum ditemukan di sumber publik. Pastikan ada di balé sebelum disebut di paper.
+4. Angka skala jalur pengganti MoU DKI (jumlah siswa SMA dan SMK di kota sasaran) masih perlu data resmi.
+5. Sebaran FLPP per kota perlu diminta ke BTN.
+6. Nilai tukar Poin Rumah 1,2x dan batas angka Cek Siap KPR masih usulan tim.
