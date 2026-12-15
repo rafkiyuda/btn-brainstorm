@@ -10,6 +10,7 @@ Diperbarui 15 Desember 2026, setelah cek masukan sesi mentor Kak Belinda.
 
 - Fokus marketing, inovasi produk seminimal mungkin. Program memakai produk dan fitur BTN yang sudah ada.
 - Tidak memakai em dash. Bahasa Indonesia yang natural.
+- Di web dan paper, jangan sebut nama orang (termasuk Kak Belinda). Masukan mentor ditulis sebagai argumen dan keputusan tim sendiri. Nama hanya ada di catatan internal ini.
 - Semua target berstatus usulan dan perlu dikalibrasi dengan data BTN.
 
 ## Payung dan positioning
