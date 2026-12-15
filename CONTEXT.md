@@ -46,6 +46,7 @@ Diperbarui 15 Desember 2026, setelah cek masukan sesi mentor Kak Belinda.
 - **Sekalian di balé** bukan program terpisah, tetapi nama kampanye untuk Rumah Saya.
 - **Cek Siap KPR hal ke-6:** dana darurat dihitung dari sisa Dana Siap Akad setelah DP dan biaya akad (minimal 1 kali cicilan), karena Bantalan Cicilan baru dibuat setelah akad.
 - **Benchmark Youth Housing Dream:** versi balé adalah Voucher Akad, bukan jalur prioritas.
+- Banner siklus H ke R: "Bonus siklus: saat anak debitur masuk usia sekolah, orang tua bisa membukakan Tabungan BTN Juara atau SimPel untuk anaknya dengan persetujuan orang tua, lalu anak memulai tahap Rintis." Klaim data wali dihapus karena belum terverifikasi.
 - Kartu positioning H tidak lagi menyebut "Cicilan Aman Otomatis" dan "tingkat Langkah Rumah" (bukan fitur BTN).
 
 ## Cek masukan Kak Belinda (20 poin)
@@ -73,13 +74,12 @@ Semua poin di bawah adalah masukan Kak Belinda, termasuk untuk tahap A dan H. Sa
 | H: rangkai fitur BTN yang sudah ada | Terjawab | Rumah Saya, kartu H diperbaiki |
 | H: Bantalan Cicilan realistis, bisa ditarik kapan saja | Terjawab | Tabungan biasa, hal ke-6 Cek Siap KPR diperbaiki |
 | H: hadiah Rumah Saya 90 Hari untuk konsistensi 3 bulan | Terjawab | Hadiah sekali di bulan ke-3, digabung dengan Sekalian di balé |
-| H: retensi tidak bergantung loop H ke R | Sebagian | Loop jadi bonus. Banner siklus di timeline masih menyebut data wali |
+| H: retensi tidak bergantung loop H ke R | Terjawab | Loop jadi bonus. Banner siklus ditulis ulang sebagai bonus lewat persetujuan orang tua, tanpa klaim data wali |
 
 ## Yang masih terbuka
 
 1. Ganti nama tahap U jadi "Uang Pertama"? Dokumen cek feedback mengusulkannya, tetapi web masih memakai "Uang Saku" sampai tim memutuskan.
-2. Banner siklus H ke R di timeline masih menyebut pembukaan rekening anak lewat data wali, yang belum terverifikasi. Belum diubah.
-3. Indikasi Limit belum ditemukan di sumber publik. Pastikan ada di balé sebelum disebut di paper.
-4. Angka skala jalur pengganti MoU DKI (jumlah siswa SMA dan SMK di kota sasaran) masih perlu data resmi.
-5. Sebaran FLPP per kota perlu diminta ke BTN.
-6. Nilai tukar Poin Rumah 1,2x dan batas angka Cek Siap KPR masih usulan tim.
+2. Indikasi Limit belum ditemukan di sumber publik. Pastikan ada di balé sebelum disebut di paper.
+3. Angka skala jalur pengganti MoU DKI (jumlah siswa SMA dan SMK di kota sasaran) masih perlu data resmi.
+4. Sebaran FLPP per kota perlu diminta ke BTN.
+5. Nilai tukar Poin Rumah 1,2x dan batas angka Cek Siap KPR masih usulan tim.
