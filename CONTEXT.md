@@ -26,16 +26,16 @@ Diperbarui 15 Desember 2026, setelah cek masukan sesi mentor Kak Belinda.
 
 | Tahap | Fungsi bisnis | Peran | Program payung | Tagline | Ukuran utama | Pemicu naik |
 |---|---|---|---|---|---|---|
-| R Rintis (SMA 15–18) | Akuisisi | Mulai kebiasaannya | Sekolah Juara balé | Nabung jadi seru sejak putih abu-abu. | Sekolah mitra aktif, pelajar selesai Misi 26 Hari per semester | Usia 17 atau diterima kuliah |
-| U Upgrade (mahasiswa 18–22) | Aktivasi | Tumbuhkan saldonya | balé Kampus Pass, pesan utama "DP dicicil sejak kuliah" | Tiap uang masuk, DP ikut nambah. | Pemegang Kampus Pass aktif di bulan ke-3 dan ke-6 | Gaji pertama masuk |
+| R Rintis (SMA 15–18) | Akuisisi, edukasi | Belajar nabung dan mulai kebiasaannya | Sekolah Juara balé | Belajar nabung jadi seru sejak putih abu-abu. | Sekolah mitra aktif, pelajar selesai kartu literasi dan Misi 26 Hari per semester | Usia 17 atau diterima kuliah |
+| U Upgrade (mahasiswa 18–22) | Aktivasi, edukasi | Pahami hitungan rumahnya | Dari Sewa ke Rumah, dengan balé Kampus Pass sebagai pengait bulanan | Naik level: dari penyewa jadi calon pemilik. | Pemegang Kampus Pass aktif di bulan ke-3 dan ke-6, dan yang menyelesaikan seri Dari Sewa ke Rumah | Gaji pertama masuk |
 | M Menabung (first jobber 22–25) | Dana murah | Kunci DP-nya | Setahun Siap KPR | Tiap gajian, DP rumah nambah sendiri. | Target Dana Siap Akad tercapai dalam 12 bulan | Syarat KPR terpenuhi dan Dana Siap Akad mencapai target |
 | A Akad (25–30, siap KPR) | Konversi KPR | Wujudkan akadnya | Cek Siap KPR | Nggak perlu nunggu mapan, cukup tahu kapan siap. | Pengguna Cek Siap KPR yang mengajukan dalam 90 hari | Akad dan serah terima kunci |
 | H Huni (debitur KPR) | Retensi | Jaga rumahnya | Rumah Saya (kampanye: Sekalian di balé) | Kunci di tangan, urusan rumah beres di balé. | Debitur dengan dua tagihan rumah rutin di bulan ke-12 | Anak usia sekolah, kembali ke R (bonus) |
 
 ## Program per tahap
 
-- **R:** Sekolah Juara balé (kerja sama sekolah atau yayasan, modul literasi, laporan literasi tahunan, kantin QRIS). Skema: Misi 26 Hari, Misi Bareng, Kelas Rumah 30 Detik. Pintu masuk: Kemendikdasmen, yayasan swasta, kota tier 2. Sekolah negeri DKI lewat literasi saja karena KJP Plus disalurkan lewat Bank DKI.
-- **U:** Poin Rumah (prioritas tinggi, pesan utama U, tampil dalam rupiah dan persen DP), balé Kampus Pass (pengait bulanan, mitra brand per kuartal, benefit hanya untuk yang aktif bulan ini), Setiap Uang Masuk Sebagian ke Rumah, Bayar Kos Pakai balé, Satu Kos Pakai balé, Dari Kos ke Rumah.
+- **R:** Tahap edukasi: belajar menabung dulu, lalu dipraktikkan. Sekolah Juara balé (kerja sama sekolah atau yayasan, modul literasi, laporan literasi tahunan, kantin QRIS). Skema: Misi 26 Hari, Misi Bareng, Kelas Rumah 30 Detik. Pintu masuk: Kemendikdasmen, yayasan swasta, kota tier 2. Sekolah negeri DKI lewat literasi saja karena KJP Plus disalurkan lewat Bank DKI.
+- **U:** Tahap edukasi properti selagi masih menyewa. Dari Sewa ke Rumah (pesan utama, prioritas tinggi: biaya hunian, sewa vs beli, cara menghitung DP dan cicilan, ditutup simulasi sewa vs cicilan rumah subsidi), balé Kampus Pass (pengait bulanan, mitra brand per kuartal, benefit hanya untuk yang aktif bulan ini), Bayar Sewa Hunian Pakai balé (Mamikos sebagai platform sewa hunian, atau transfer ke pemilik), Poin Rumah (jembatan ke M), Satu Hunian Pakai balé. Sisihan setiap uang masuk dibuang dari U karena mengumpulkan DP adalah tugas M. Di web dan paper tidak memakai kata "kos" kecuali nama Mamikos.
 - **M:** Setahun Siap KPR. BTN Siap sebagai Dana Siap Akad, target dari AI Gaji Segini, transfer berkala dari bank gaji, hitung mundur syarat KPR subsidi, kota tier 2 lebih dulu.
 - **A:** Kampanye Kamu Bisa (lanjutan ajakan BTN "tak perlu tunggu mapan" di BTN Expo 2026), AI Gaji Segini Bisa Rumah Apa?, Cek Siap KPR (6 hal, status Siap/Hampir/Belum), Rumah Bareng Komunitas, Voucher Akad. Tidak ada antrean prioritas. Rent To Own cabang prioritas rendah.
 - **H:** Rumah Saya 90 Hari (hadiah sekali di bulan ke-3), Bantalan Cicilan (tabungan biasa, diisi dari sisa Dana Siap Akad), Layanan Rumah Pertama (Home Service, BTN Homepower, Smart Residence), Rapor Rumah tahunan dan Tahun Ajaran Baru.
@@ -47,7 +47,8 @@ Diperbarui 15 Desember 2026, setelah cek masukan sesi mentor Kak Belinda.
 - **Sekalian di balé** bukan program terpisah, tetapi nama kampanye untuk Rumah Saya.
 - **Cek Siap KPR hal ke-6:** dana darurat dihitung dari sisa Dana Siap Akad setelah DP dan biaya akad (minimal 1 kali cicilan), karena Bantalan Cicilan baru dibuat setelah akad.
 - **Benchmark Youth Housing Dream:** versi balé adalah Voucher Akad, bukan jalur prioritas.
-- **Nama tahap U: Upgrade** (bukan Uang Saku atau Uang Pertama). Di tahap ini tabungan masa sekolah naik level jadi cicilan DP. Tagline tetap "Tiap uang masuk, DP ikut nambah." supaya berima dengan tagline M.
+- **Nama tahap U: Upgrade** (bukan Uang Saku atau Uang Pertama). Tagline U: "Naik level: dari penyewa jadi calon pemilik." Tagline lama "Tiap uang masuk, DP ikut nambah." dibuang karena overlap dengan M (Rafki, 15 Desember 2026). U belajar menghitung rumah, M mengumpulkan DP dari gaji.
+- **Tagline R:** "Belajar nabung jadi seru sejak putih abu-abu." R dan U ditekankan sebagai tahap edukasi.
 - Banner siklus H ke R: "Bonus siklus: saat anak debitur masuk usia sekolah, orang tua bisa membukakan Tabungan BTN Juara atau SimPel untuk anaknya dengan persetujuan orang tua, lalu anak memulai tahap Rintis." Klaim data wali dihapus karena belum terverifikasi.
 - Kartu positioning H tidak lagi menyebut "Cicilan Aman Otomatis" dan "tingkat Langkah Rumah" (bukan fitur BTN).
 
@@ -62,8 +63,8 @@ Semua poin di bawah adalah masukan Kak Belinda, termasuk untuk tahap A dan H. Sa
 | R: payung komunitas sekolah lewat B2B, beri nama dulu | Terjawab | Sekolah Juara balé |
 | R: MoU Dinas Pendidikan DKI | Sebagian | Diganti Kemendikdasmen, yayasan swasta, kota tier 2. Angka skala pengganti belum ada |
 | U: kerja sama brand, ekosistem bernama, mitra bergilir | Terjawab | balé Kampus Pass |
-| U: aplikasi uang saku terlalu ramai | Terjawab | Isi U dibuka ke semua uang masuk, dan nama tahap diganti jadi Upgrade |
-| U: bungkus dengan value kuat, poin untuk DP | Terjawab | "DP dicicil sejak kuliah" jadi pesan utama, Poin Rumah prioritas tinggi |
+| U: aplikasi uang saku terlalu ramai | Terjawab | U digeser jadi edukasi properti selagi masih menyewa, nama tahap diganti jadi Upgrade |
+| U: bungkus dengan value kuat, poin untuk DP | Terjawab | Pembungkus "dari penyewa jadi calon pemilik", Poin Rumah sebagai jembatan ke M |
 | M: sistem otomatis seperti target di Bibit khusus KPR | Terjawab | Setahun Siap KPR, tagline M |
 | M: kota tier 2 | Sebagian | Kota tier 2 lebih dulu. Sebaran FLPP per kota perlu diminta ke BTN |
 | Retensi, bukan aktivasi (Rafki, disetujui Kak Belinda) | Terjawab | Kotak retensi, ukuran aktif bulan ke-3 dan ke-6 |
