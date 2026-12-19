@@ -10,7 +10,7 @@ Diperbarui 19 Desember 2026 mengikuti versi paper. Sebelumnya diperbarui 15 Dese
 
 - Nama solusi: **RUMAH balé**. Di web tampil sebagai section "Solusi RUMAH balé" tepat setelah hero.
 - Dua solusi di satu benang tabungan:
-  - Jangka pendek **Harian Jadi Rumah** (2027 sampai pertengahan 2028): tahap M, A, dan H untuk debitur. Segmen utama first jobber 22–30, ditambah debitur KPR 0–5 tahun setelah akad. Program: Setahun Siap KPR, Cek Siap KPR dan Kunci Akad, Rumah Saya. Target usulan: 150 ribu penabung aktif, 20 ribu akad dalam 18 bulan.
+  - Solusi segera (immediate solution) **Harian Jadi Rumah** (mulai 2027; tagline "Gajian, tagihan, sampai bayar QRIS, semuanya jadi langkah ke rumah."): tahap M, A, dan H untuk debitur. Segmen utama first jobber 22–30, ditambah debitur KPR 0–5 tahun setelah akad. Program: Setahun Siap KPR, Cek Siap KPR dan Kunci Akad, Rumah Saya. Target usulan: 150 ribu penabung aktif, 20 ribu akad dalam 18 bulan.
   - Jangka panjang **perjalanan penuh RUMAH balé**: pilot R dan U 2027, diperluas mulai 2028. R dan U adalah tahap edukasi.
 - Benang tabungan: Poin Rumah, Dana Siap Akad, Kunci Akad, Bantalan Cicilan, di satu kartu progres Langkah Rumah.
 - Tahap M dimulai dengan Tabungan BTN Batara (setoran awal Rp200 ribu). Kebiasaan: **Atur Sekali, Jalan Sendiri** (menggantikan 30 Hari Pertama di balé), sekitar 20 transaksi per bulan di bulan 1–3 lalu sekitar 12.
@@ -30,7 +30,7 @@ Diperbarui 19 Desember 2026 mengikuti versi paper. Sebelumnya diperbarui 15 Dese
 ## Payung dan positioning
 
 - Payung siklus: **"Dari rekening pertama, sampai rumah pertama."** Dipakai untuk judul strategi di paper dan kampanye merek jangka panjang.
-- Pesan konsumen jangka pendek: "Transaksi harian yang sama, tapi ujungnya rumah pertama." Dipakai untuk iklan empat program jangka pendek usia 22–30.
+- Pesan konsumen solusi segera: "Transaksi harian yang sama, tapi ujungnya rumah pertama." Dipakai untuk iklan empat program solusi segera usia 22–30.
 - Pernyataan positioning: Untuk anak muda Indonesia yang ingin punya rumah suatu hari nanti, balé adalah aplikasi bank harian yang menyambungkan setiap transaksi ke langkah menuju rumah pertama, karena BTN adalah bank yang paling banyak mengantar keluarga Indonesia ke rumah pertama.
 - Brand equity: urusan rumah ya BTN, dan jalannya dimulai sejak rekening pertama di balé. Ditulis sebagai masukan mentor yang diterima dan dipertajam (analogi kategori: UMKM ke BRI, bisnis ke BCA atau Mandiri, pendidikan ke BNI, rumah ke BTN).
 - Paragraf jembatan: balé sudah mencapai 5,02 juta pengguna terdaftar, tetapi aplikasi yang lengkap dan membantu tidak cukup karena semua bank juga begitu. RUMAH adalah nilai yang membuat orang memilih balé.
@@ -106,3 +106,10 @@ Semua poin di bawah adalah masukan Kak Belinda, termasuk untuk tahap A dan H. Sa
 4. Nilai tukar Poin Rumah 1,2x dan batas angka Cek Siap KPR masih usulan tim.
 5. Kunci Akad: provisi 1% dan taksasi Rp300 ribu di KPR subsidi belum terkonfirmasi (kalau provisi FLPP nol, nilai hak subsidi turun ke sekitar Rp550 ribu). Titik balik 15%, bunga reguler 7,99% (lembar tarif 2025), DP 10% dan appraisal Rp350 ribu juga perlu dicek ke BTN.
 6. APK perguruan tinggi 2025 sekitar 33% (dasar pemicu kelulusan) perlu dicek ke tabel BPS. Cara setor tunai pelajar yang dekat dengan sekolah perlu dicek ke BTN.
+
+## Update 19 Desember 2026 (siang)
+- Istilah "jangka pendek" diganti "solusi segera" (immediate solution), sesuai paper.
+- Siang Hemat diganti nama jadi balé 3S+ (balé 3S yang diperbaiki).
+- Ditambah di web: tagline Harian Jadi Rumah, tabel kanal kampanye (booth digital di balé, TikTok/Reels/Shorts, WhatsApp dan notifikasi, lapangan), tabel roadmap dan anggaran (Table 7 paper), link prototipe rumah-bale.vercel.app, tabel kenapa nasabah bertahan (baris baru Figure 27 paper).
+- Angka sewa tahap U ikut paper: 46% pelajar dan mahasiswa sudah membayar sewa (survei pelajar, n = 50).
+- Warna paper diganti ke palet tim (navy, biru royal, merah, emas); web memakai palet sendiri, hanya kartu solusi segera yang diganti dari oranye ke merah.
